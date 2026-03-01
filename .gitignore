@@ -1,0 +1,8 @@
+venv/
+*.pyc
+__pycache__/
+.DS_Store
+kanema.pixnet.net/
+wget*.log
+image_urls*.txt
+download_images.log
